@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.glb
+*.obj
+*.zip
+dist/
+runs/
+work/
+raw/
+.env
